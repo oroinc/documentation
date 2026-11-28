@@ -170,6 +170,11 @@ Application
 
   .. image:: /user/img/system/user_management/manage_passwords.png
 
+* **Manage Service Accounts** --- Enables a user to select or clear the
+  **Service account** checkbox when creating or editing back-office users.
+  The corresponding **Create** or **Edit** permission for the **User**
+  entity is also required.
+
 * **Share Data View** --- Enables a user to :ref:`share and unshare the grid views <doc-grids-actions-grid-views-share>` that they have configured.
 
   .. image:: /user/img/system/user_management/grid_share.png
