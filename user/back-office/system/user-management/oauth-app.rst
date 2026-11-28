@@ -44,7 +44,14 @@ To create a new OAuth application in the back-office:
    * **Application Name** --- Provide a meaningful name for the application you are adding.
    * **Active** --- Select the **Active** checkbox to activate the new application.
    * **Grants** --- Select the grant type to apply to the new application. Currently, the available grant types are *Authorization Code*, *Client Credentials* and *Password*. The |Authorization Code Grant| type is used by confidential and public clients to exchange an authorization code for an access token, the |OAuth Client Credentials Grant| type is used for machine-to-machine authentication (e.g., in a cron job that performs maintenance tasks over an API) and |OAuth Password Grant| is used by trusted first-party clients to exchange the credentials (username and password) for an access token.
-   * **Users** --- The field appears when selecting *Client Credentials* as a grant type in the previous field. Select a customer user who you want to assign the new application to.
+   * **Users** --- The field appears when selecting *Client Credentials*
+     as the grant type. Only back-office users marked as Service Accounts
+     are available for selection.
+
+     .. note:: Existing Client Credentials applications associated with
+        standard user accounts cannot be edited. An administrator must
+        mark the owner as a Service Account or create a new application
+        under a Service Account.
    * **Redirect URLs** --- The field appears when selecting *Authorization Code* as a grant type. The list of URLs to which it is allowed to redirect the user back to.
 
 4. Click **Create**.

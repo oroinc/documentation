@@ -173,6 +173,25 @@ When you suspect a security breach, you can reset passwords for multiple users a
 
      .. image:: /user/img/system/user_management/users_mass_reset_passwords.png
 
+Service Accounts
+----------------
+
+A Service Account is a back-office user account intended to own
+OAuth applications that use the Client Credentials grant type.
+
+Selecting or clearing the **Service account** checkbox requires the
+**Manage Service Accounts** :ref:`capability <admin-capabilities>`.
+
+To mark a user as a Service Account:
+
+1. Navigate to **System > User Management > Users**.
+2. Open the user record and click **Edit**.
+3. Select the **Service account** checkbox.
+4. Click **Save and Close**.
+
+Only users marked as Service Accounts can be selected as owners of
+new back-office OAuth applications that use Client Credentials.
+
 .. _user-guide-add-oauth-to-user:
 
 Add OAuth Applications to a User
