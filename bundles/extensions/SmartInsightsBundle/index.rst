@@ -42,13 +42,13 @@ Default Allowlist
 
 The ``Oro\Bundle\SmartInsightsBundle\Migrations\Data\ORM\UpdateEntityConfigValues`` data fixture sets the default **Include in Smart Insights** values from ``Migrations/Data/ORM/data/smart_insights_entity_config.yml``:
 
-* A listed entity is included with the fields under its ``included_fields`` key. Its other fields are excluded. An entity listed with ``~`` is included without fields.
-* A class without entity config is skipped, so the file can list entities of optional packages.
-* A previously included entity that is no longer listed gets ``false`` for itself and its fields.
+* A listed entity is included with the fields under its ``included_fields`` key. An entity listed with ``~`` is included without fields.
+* The fixture does not exclude anything. Entities and fields that the file does not list keep their current value, for example, the ones that a project includes in code.
+* A class without entity config is skipped. As a result, the file can list entities of optional packages.
 
 The fixture does not change a value that an administrator changed in Entity Management. Such changes are detected through the entity config audit log (the ``oro_entity_config_log_diff`` table), which the platform writes for changes made by a logged-in user. A value changed by an administrator at any time keeps its current value, even when a later version of the allowlist lists it differently.
 
-The fixture is versioned, so an allowlist change takes effect with an increased fixture version. A run without changes persists and notifies nothing.
+Do not increase the fixture version. The audit log does not record values that a project sets in code. For this reason, each new run of the fixture includes a listed entity or field even if a project excluded it in code. To apply a later allowlist change to existing installations, add a separate data fixture. If no value changes, the fixture saves nothing.
 
 .. _bundle-docs-extensions-smart-insights-bundle-feature-toggles:
 
