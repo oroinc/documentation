@@ -14,6 +14,7 @@ The **System** menu of the back-office contains post-install configuration setti
    :alt: System menu
 
 * :ref:`Configuration <mc-system-configuration>` --- Manage system settings and settings specific for CRM, Commerce and marketing features.
+* :ref:`Configuration Import and Export <user-guide--system-configuration--import-export>` --- Transfer configuration settings from one Oro application to another, for example, from a staging environment to a production environment.
 * :ref:`User Management <user-guide-user-management>` --- Configure user, role and access management in the application and determine levels of access to data.
 * :ref:`Theme Configuration <back-office-theme-configuration>` --- Configure and customize storefront look and feel.
 * :ref:`Contact Reasons <admin-guide-contact-reasons>` --- Manage contact reasons used to categorize contact requests submitted through your website.

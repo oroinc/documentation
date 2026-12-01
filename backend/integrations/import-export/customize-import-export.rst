@@ -201,3 +201,32 @@ OroImportExportBundle. Include it into the twig template in the navigation block
 
         {# ... #}
     {% endblock %}
+
+Restrict Access to Import and Export Results
+--------------------------------------------
+
+A user downloads an export file or an import error log only when the user's access level on import/export results
+covers it and, if the ACL protects its entity, the user has the View permission on that entity.
+When the entity ACL does not protect the data of the result, add an access checker. For example, the system
+configuration uses an access checker, because the ACL does not protect configuration values.
+
+An access checker implements ``Oro\Bundle\ImportExportBundle\Acl\Voter\ImportExportResultAccessCheckerInterface``.
+It can only deny the access that the entity ACL gives.
+
+To register an access checker, tag the service with ``oro_importexport.result_access_checker``:
+
+.. code-block:: yaml
+   :caption: src/Acme/Bundle/DemoBundle/Resources/config/services.yml
+
+    services:
+        acme_demo.importexport.result_access_checker:
+            class: Acme\Bundle\DemoBundle\ImportExport\TaskResultAccessChecker
+            tags:
+                - { name: oro_importexport.result_access_checker }
+
+A result of the system configuration needs the permission to manage the configuration of its scope.
+For a scope that is not global, implement ``Oro\Bundle\ConfigBundle\ImportExport\Security\ConfigScopeResultAccessCheckerInterface``
+and tag the service with ``oro_config.importexport.scope_result_access_checker``. The first access checker that
+supports a result decides. Identify the scope by the processor alias that the application stores in the
+``processorAlias`` option of the result, not by a job option that the user sets.
+When no access checker supports a result of a scope that is not global, nobody can open it.

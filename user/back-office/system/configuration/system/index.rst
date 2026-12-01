@@ -53,8 +53,3 @@ Learn how to configure localization options, currency and tracking, as well as u
    General Setup <general-setup/index>
    Integrations <integrations/index>
    Websites <websites/index>
-
-
-
-
-

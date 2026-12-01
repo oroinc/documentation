@@ -10,6 +10,7 @@ YAML
    acls
    acl-categories
    assets
+   config-importexport-fields
    dashboards
    datagrids
    entity-config

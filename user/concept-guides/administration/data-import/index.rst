@@ -210,6 +210,23 @@ If the :ref:`Externally Stored Files <attachment-bundle-externally-stored-files>
 
 .. note:: Pay attention that URLs to files or images exported from the ACL protected fields are not publicly accessible and cannot be used for import as is.
 
+.. _concept-guide-data-import--configuration-settings:
+
+Import and Export of Configuration Settings
+-------------------------------------------
+
+In addition to entity records, you can import and export configuration settings. This option enables you to transfer settings from one Oro application to another, for example, from a staging environment to a production environment.
+
+Configuration import and export applies to the :ref:`global configuration settings <mc-system-configuration>` and the :ref:`organization configuration settings <doc-organization-configuration>`. You export the selected configuration sections to a CSV file in the source application and import this file in the target application.
+
+Configuration settings import differs from the import of entity records in the following ways:
+
+* The import updates only the settings listed in the file. All other settings remain unchanged.
+* Settings that refer to records, such as the default email owner, are transferred by the record name, not by its ID.
+* Settings that contain sensitive data, such as passwords, are not exported or imported.
+
+For more information, see :ref:`Import and Export of Global Configuration Settings <user-guide--system-configuration--import-export>` and :ref:`Import and Export of Organization Configuration Settings <user-guide--organization-configuration--import-export>`.
+
 
 **Related Topics**
 
@@ -231,5 +248,5 @@ If the :ref:`Externally Stored Files <attachment-bundle-externally-stored-files>
 * :ref:`Import Accounts <mc-customers-accounts-import>`
 * :ref:`Import Contacts <import-contacts>`
 * :ref:`Import External Orders in JSON Format <user-guide--sales--orders--external-orders-import>`
-
-
+* :ref:`Import and Export of Global Configuration Settings <user-guide--system-configuration--import-export>`
+* :ref:`Import and Export of Organization Configuration Settings <user-guide--organization-configuration--import-export>`
