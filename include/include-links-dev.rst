@@ -4272,6 +4272,10 @@ Links (Dev)
 
    <a href="https://github.com/dequelabs/axe-core" target="_blank">axe-core</a>
 
+.. |list of axe-core rules| raw:: html
+
+   <a href="https://dequeuniversity.com/rules/axe/latest" target="_blank">list of axe-core rules</a>
+
 .. |NodeElement| raw:: html
 
    <a href="https://github.com/minkphp/Mink/blob/9ea1cebe3dc529ba3861d87c818f045362c40484/src/Element/NodeElement.php" target="_blank">NodeElement</a>

@@ -899,6 +899,18 @@ Then add the step after the steps that bring the page to the state you want to c
 
 The step checks the rules with the ``wcag2a``, ``wcag2aa``, ``wcag21a``, ``wcag21aa``, ``wcag22aa`` and ``best-practice`` tags of axe-core. The rules are set in the ``Resources/axe/config.json`` file of OroTestFrameworkBundle.
 
+To check the page without some of the rules, use the ``the page state should have no accessibility violations except:`` step. For example, use this step when the page has a known violation that another task fixes. List the IDs of the rules to exclude in a table, one rule ID per row:
+
+.. code-block:: gherkin
+
+    Given I am on the homepage
+    Then the page state should have no accessibility violations except:
+      | page-has-heading-one |
+
+The step checks the page with all other rules of the configuration. The exclusion applies only to this step. Other accessibility steps of the scenario check all rules. The error message of the step lists the excluded rules. If the table contains a rule ID that the installed axe-core version does not include, the step fails with an error that names this rule ID.
+
+For the IDs and descriptions of the axe-core rules, see the |list of axe-core rules| on the Deque University website. The list describes the latest axe-core version.
+
 The axe-core version is set in the ``Resources/axe/package.json`` file of OroTestFrameworkBundle. After a version change, ``composer install`` installs the new version.
 
 Troubleshooting
