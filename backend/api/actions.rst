@@ -897,8 +897,8 @@ This action is executed when the following |ApiEvents| are dispatched:
     "pre_submit","This event is dispatched at the beginning of the Form::submit() method."
     "submit","This event is dispatched after the Form::submit() method has submitted and mapped the children, and after reverse transformation to normalized representation."
     "post_submit","This event is dispatched at the very end of the Form::submit()."
-    "pre_validate","This event is dispatched at the end of the form submitting process, just before data validation. It can be used to final form data correcting after all listeners, except data validation listener, are executed and all relationships between submitted data are set."
-    "post_validate","This event is dispatched at the end of the form submitting process, just after data validation. It can be used to finalize the form after all listeners, including the data validation listener, are executed. E.g. it can be used to correct form validation result."
+    "pre_validate","This event is dispatched at the end of the form submitting process, just before data validation. It can be used to perform final form data corrections after all listeners, except the data validation listener, have been executed and all relationships between the submitted data have been established."
+    "post_validate","This event is dispatched at the end of the form submitting process, just after data validation. It can be used to finalize the form after all listeners, including the data validation listener, have been executed. For example, it can be used to modify the form validation result. Note that this event is dispatched even if the submitted data are not valid. Use isValid() method of the form if your logic should be executed only when the submitted data are valid."
     "pre_flush_data","This event is dispatched after the database transaction is open but before data are flushed into the database. Do not call EntityManager::persist() and EntityManager::remove() during handling of this event, use addAdditionalEntity() and addAdditionalEntityToRemove() methods of the context instead."
     "post_flush_data","This event is dispatched after data are successfully flushed into the database but before the database transaction is committed."
     "post_save_data","This event is dispatched after data are successfully flushed into the database, and the database transaction is committed. It can be used to perform some not crucial operations after data are saved into the database. It means that failure of these operations will not roll back data saved into the database."
@@ -909,6 +909,8 @@ This action is executed when the following |ApiEvents| are dispatched:
 .. note:: When a request contains :ref:`included entities <web-services-api--create-update-related-resources>`, these events are dispatched for the included entities first and then for the primary entity. Each entity has its own context. Use the **getSharedData()** method of the `Context <#context-class>`__ class to share data between events for different entities.
 
 An example of a processor used to modify the submitted data is |MapPrimaryField|. You can also run ``php bin/console oro:api:debug customize_form_data`` to display other processors registered in this action.
+
+.. note:: The |ValueNormalizer| can be used in ``customize_form_data`` processors to convert input values to the appropriate data type.
 
 .. _get-config-action:
 
