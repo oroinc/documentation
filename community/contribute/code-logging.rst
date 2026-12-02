@@ -51,7 +51,7 @@ How to Use Logger
     .. code-block:: text
 
         tags:
-            - { name: monolog.logger, channel: oro_api }
+            - { name: monolog.logger, channel: oro_workflow }
 
    You can reuse existing channel only to override or extend the existing logger aware service.
 
