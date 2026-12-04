@@ -640,7 +640,7 @@ The default configuration for extension with alias "oro_commerce_mcp":
             # The configuration of CORS requests for MCP server.
             cors:
 
-                # The list of origins that are allowed to send CORS requests.
+                # The list of origins that are allowed to send CORS requests. The DNS rebinding protection also allows the Origin header of these origins.
                 allow_origins:
 
                     # Default:
@@ -1052,7 +1052,7 @@ The default configuration for extension with alias "oro_frontend_commerce_mcp":
             # The configuration of CORS requests for MCP server.
             cors:
 
-                # The list of origins that are allowed to send CORS requests.
+                # The list of origins that are allowed to send CORS requests. The DNS rebinding protection also allows the Origin header of these origins.
                 allow_origins:
 
                     # Default:
