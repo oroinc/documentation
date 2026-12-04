@@ -76,6 +76,7 @@ Application Setup and Configuration
                          <ul class="guideline__list">
                                       <li><a class="reference internal" href="upgrade-to-new-version/">Upgrade Application</a></li>
                                       <li><a class="reference internal" href="deploy-the-update/">Deploy Changes</a></li>
+                                      <li><a class="reference internal" href="service-credentials-rotation/">Rotate Service Credentials</a></li>
                          </ul>
                 </li>
                 <li>
@@ -138,6 +139,7 @@ Application Setup and Configuration
    Upgrade <upgrade-to-new-version>
    Migrate from MySQL to PostgreSQL <mysql-to-postgresql>
    Deploy Changes <deploy-the-update>
+   Rotate Service Credentials <service-credentials-rotation>
    reinstall
 
 
