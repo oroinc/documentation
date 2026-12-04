@@ -626,6 +626,7 @@ The default configuration of OroCommerceMcpBundle:
             # The configuration of CORS requests for MCP server.
             cors:
                 # The list of origins that are allowed to send CORS requests.
+                # The DNS rebinding protection also allows the Origin header of these origins.
                 # Example: [ 'https://foo.com', 'https://bar.com' ]
                 allow_origins: [ '*' ]
                 # Indicates whether CORS request can include user credentials.
