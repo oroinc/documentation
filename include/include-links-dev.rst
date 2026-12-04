@@ -6699,3 +6699,31 @@ Links (Dev)
 .. |PostgreSQL Environment Variables| raw:: html
 
     <a href="https://www.postgresql.org/docs/current/libpq-envars.html" target="_blank">PostgreSQL Environment Variables</a>
+
+.. |PostgreSQL ALTER ROLE| raw:: html
+
+    <a href="https://www.postgresql.org/docs/current/sql-alterrole.html" target="_blank">PostgreSQL ALTER ROLE</a>
+
+.. |Redis ACL| raw:: html
+
+    <a href="https://redis.io/docs/latest/operate/oss_and_stack/management/security/acl/" target="_blank">Redis ACL</a>
+
+.. |Redis Sentinel| raw:: html
+
+    <a href="https://redis.io/docs/latest/operate/oss_and_stack/management/sentinel/" target="_blank">Redis Sentinel</a>
+
+.. |Elasticsearch user API| raw:: html
+
+    <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/security-api-put-user.html" target="_blank">Elasticsearch user API</a>
+
+.. |Elasticsearch security privileges| raw:: html
+
+    <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/security-privileges.html" target="_blank">Elasticsearch security privileges</a>
+
+.. |MongoDB createUser| raw:: html
+
+    <a href="https://www.mongodb.com/docs/manual/reference/method/db.createUser/" target="_blank">MongoDB createUser</a>
+
+.. |RabbitMQ access control| raw:: html
+
+    <a href="https://www.rabbitmq.com/docs/access-control" target="_blank">RabbitMQ access control</a>
