@@ -77,6 +77,7 @@ Application Setup and Configuration
                                       <li><a class="reference internal" href="upgrade-source-code/">Upgrade Source Code</a></li>
                                       <li><a class="reference internal" href="upgrade-to-new-version/">Upgrade Application</a></li>
                                       <li><a class="reference internal" href="deploy-the-update/">Deploy Changes</a></li>
+                                      <li><a class="reference internal" href="service-credentials-rotation/">Rotate Service Credentials</a></li>
                          </ul>
                 </li>
                 <li>
@@ -139,6 +140,7 @@ Application Setup and Configuration
    Upgrade Source Code <upgrade-source-code>
    Upgrade Application <upgrade-to-new-version>
    Deploy Changes <deploy-the-update>
+   Rotate Service Credentials <service-credentials-rotation>
    reinstall
 
 

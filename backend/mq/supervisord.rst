@@ -1,3 +1,5 @@
+.. _backend--mq--supervisord:
+
 Supervisord
 ===========
 
