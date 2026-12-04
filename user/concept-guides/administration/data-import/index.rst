@@ -248,5 +248,6 @@ For more information, see :ref:`Import and Export of Global Configuration Settin
 * :ref:`Import Accounts <mc-customers-accounts-import>`
 * :ref:`Import Contacts <import-contacts>`
 * :ref:`Import External Orders in JSON Format <user-guide--sales--orders--external-orders-import>`
+* :ref:`Import and Export Roles <user-guide-user-management-permissions-roles--import-export>`
 * :ref:`Import and Export of Global Configuration Settings <user-guide--system-configuration--import-export>`
 * :ref:`Import and Export of Organization Configuration Settings <user-guide--organization-configuration--import-export>`

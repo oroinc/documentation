@@ -9,7 +9,7 @@ Configure Roles and Permissions in the Back-Office
 
 Roles are predefined sets of permissions. After users are assigned a specific role that is typically based on job functions, they can manage information relevant to their job role. One user can even have several roles to cover for a flexible set of functions.
 
-You can create as many roles as required and configure permissions for them according to the needs of your company. 
+You can create as many roles as required and configure permissions for them according to the needs of your company.
 
 There are four types of role permissions in |oro_application|:
 
@@ -21,17 +21,17 @@ There are four types of role permissions in |oro_application|:
 For **system capabilities**, you enable or disable the options you need.
 
 For **entity-level, field-level and workflow permissions**, you assign the following access levels:
- 
+
 * None
 * User
 * Business Unit
 * Division
 * Organization
 * Global
- 
+
 The set of available access levels depends on the entity's **ownership type** which limits the range of access levels you can set for actions on this entity.
 
-The following section explains what permissions you can apply to roles, what access levels can be set to permissions, and how access levels depend on the owner of the selected entity. 
+The following section explains what permissions you can apply to roles, what access levels can be set to permissions, and how access levels depend on the owner of the selected entity.
 
 .. _user-guide-user-management-permissions-ownership-type:
 .. _user-guide-user-management-permissions-ownership-type--access-levels:
@@ -60,7 +60,7 @@ You can have a **permission** to perform a number of actions to entities. The se
 +---------------+--------------------------------------------------------------------------------+
 
 For each of these permissions you can set an **access level**:
- 
+
 +---------------+----------------------------------------------------------------------------------------------------------------------------------+
 | Access Level  |  What data a user can access?                                                                                                    |
 +===============+==================================================================================================================================+
@@ -80,7 +80,7 @@ For each of these permissions you can set an **access level**:
 | Global        | All entity records within the system.                                                                                            |
 +---------------+----------------------------------------------------------------------------------------------------------------------------------+
 
-.. note:: Only two access levels are always available: **None** (access is denied) and **Global** (access to all entity records) within the system. 
+.. note:: Only two access levels are always available: **None** (access is denied) and **Global** (access to all entity records) within the system.
 
 The picture below illustrates how permissions for an entity can be configured:
 
@@ -113,7 +113,7 @@ Keep in mind that as soon as the entity is created, its ownership type cannot be
 
 * :ref:`Field Level Permissions <user-guide-user-management-permissions-roles--field-level-acl>`
 * :ref:`Entity and System Capabilities <admin-capabilities>`
-* :ref:`Create and Manage Roles <user-guide-user-management-permissions-roles--actions>` 
+* :ref:`Create and Manage Roles <user-guide-user-management-permissions-roles--actions>`
 
 .. include:: /include/include-images.rst
    :start-after: begin
@@ -129,3 +129,4 @@ Keep in mind that as soon as the entity is created, its ownership type cannot be
    Entity and System Capabilities <admin-capabilities>
    Configure User Roles <create-manage-roles>
    Field Level Permissions <field-level-acl>
+   Import and Export Roles <import-export-roles>

@@ -17,6 +17,7 @@ To learn more about import and export capabilities and how to use them, please s
    import-export
    events
    customize-import-export
+   role-import-export
    accelerate-import
    rows-postponing
    import-with-custom-format-via-batch-api
