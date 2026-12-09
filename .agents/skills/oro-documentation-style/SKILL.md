@@ -39,6 +39,9 @@ Oro-specific conventions that are easy to miss (see the reference documents for 
 - Use an em dash written as `---` between an item name and its description (STYLE-GUIDE.md).
 - In a notice that describes a problem, state what happens, why, and what the reader must do (STYLE-GUIDE.md, Notices and Supporting Content).
 - Highlight screenshots with `#B48C50`, and prefer native UI highlighting where possible (STYLE-GUIDE.md).
+- Align the main steps of a procedure and their content with the left margin, and indent only substeps (RST-SYNTAX.md, Procedure Steps).
+- Separate words in image file names and in folder names inside `img` with dashes (RST-SYNTAX.md, File Structure).
+- In a maintenance branch, check whether a new feature needs a patch release version and Enterprise edition availability information (STYLE-GUIDE.md, Patch Release Version and Enterprise Edition Availability). Do this only for new features and new content.
 
 
 ## When reviewing or rewriting documentation
