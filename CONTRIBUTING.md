@@ -82,6 +82,7 @@ Follow these recommendations when naming new documentation files:
 
 - Use lowercase letters and Arabic numerals only.
 - Separate multiple words with a dash (`-`), not an underscore (`_`).
+- Apply the same rules to image files and to folders inside the `img` folder, for example, `img/headless-applications/create-headless-applications.png`.
 - Avoid special symbols (`/`, `$`, `#`, etc.).
 - Save documentation source files with the `.rst` extension.
 

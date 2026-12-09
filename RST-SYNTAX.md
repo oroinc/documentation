@@ -21,9 +21,9 @@ For building the documentation and verifying your changes, see [BUILD.md](BUILD.
 |---|---|
 | **`index.rst`** | A mandatory file in each folder that serves as the documentation master file. It usually represents a welcome page and includes a table of contents (`toctree`). |
 | **`topic-1.rst`** | Another RST file whose content must be included in the `toctree` of the `index.rst` file. Separate multiple words in the file name with a dash. |
-| **`img_1.png`** | An image file that is named with underscores and located in the `img` folder of the relevant directory. |
+| **`img-1.png`** | An image file that is located in the `img` folder of the relevant directory. Separate multiple words in image file names and in the names of folders inside `img` with a dash. |
 
-Source files and image files use different word separators: `.rst` file names use dashes so that they form correct HTML links on the website, while image file names use underscores. See [File Naming Conventions](CONTRIBUTING.md#file-naming-conventions).
+Source files, image files, and folders inside `img` use dashes to separate words, so that they form correct HTML links on the website. See [File Naming Conventions](CONTRIBUTING.md#file-naming-conventions).
 
 ![IDE file tree showing RST files named with dashes, such as code-logging.rst and code-ui-translations.rst](_assets/rst-syntax/filename-dashes.png)
 
@@ -82,7 +82,7 @@ Capitalize headings and start them consistently with the same part of speech. Fo
 |---|---|---|
 | **Bulleted lists** | `*  item 1`<br>`*  item 2` | Bullets can be `*`, `+`, or `-`. |
 | **Enumerated lists** | `1. Item 1`<br>`2. Item 2`<br>`#. Item 3`<br>`#. Item 4` | Lists can be numbered automatically with `#`. |
-| **Nested list structure** | See the example below. | Mind the structure — a nested list must align with the text it refers to. |
+| **Nested list structure** | See the example below. | Mind the structure — a nested list must align with the text it refers to. This applies to substeps. For the main steps of a procedure, see [Procedure Steps](#procedure-steps). |
 
 Start a bulleted list with `*`, `+`, or `-` followed by whitespace:
 
@@ -120,6 +120,31 @@ Mixed and nested structures:
 
    - *Italic*
    - **Bold**
+```
+
+### Procedure Steps
+
+Align the main steps of a procedure and their content, such as step results, images, and lists of options, with the left margin. Indent only substeps, such as `a.`, `b.`, `c.` or nested numbered steps, under the step they belong to.
+
+Number the main steps explicitly (`1.`, `2.`, `3.`), not with `#.`. Content at the left margin ends the numbered list, so the next step starts a new list. Explicit numbers keep the numbering correct, while `#.` restarts it from 1.
+
+```rst
+4. Click **Save Settings**.
+
+The page reloads.
+
+.. image:: /user/img/concept-guides/ai/ai-smart-brief-settings-global.png
+   :alt: The AI Smart Brief global settings
+
+5. Configure the following options:
+
+* **AI Integration** --- Select the integration that writes the summaries.
+* **Customer Summary** --- Select this checkbox to show the summary on customer view pages.
+
+6. Set up the cache:
+
+   a. Enter the cache lifetime.
+   b. Select the refresh mode.
 ```
 
 Use a double dash (`--`) to render a single dash in text.
@@ -466,6 +491,8 @@ at the end of the row, and then click |IcDelete|.
 
 ![Rendered sentence with the More Options icon and the delete icon shown inline](_assets/rst-syntax/substitution-icons-rendering.png)
 
+Include only the files whose substitutions the page uses. Remove an include, such as `/include/include-svg.rst`, when the page no longer uses its substitutions.
+
 
 ## Notices
 
@@ -512,6 +539,7 @@ When a warning appears, it specifies the file name and the line number. If you d
 | **`Explicit markup ends without a blank line; unexpected unindent.`** | There is no whitespace in an explicit markup block (includes, tables, comments, or other directives). | Check the punctuation and indentation of the markup block. Align the options (`:alt:`) with the `image` directive. |
 | **`Inline emphasis start-string without end-string.`** | The text formatting is specified incorrectly. | You may have skipped an asterisk (`*`), a backquote, or another punctuation mark at the end of the formatted word. |
 | **`Inline interpreted text or phrase reference start-string without end-string.`** | The formatted word or reference link is specified incorrectly. | You may have skipped a backquote, an underscore (`_`), a slash (`/`), or another punctuation mark at the end of the formatted word or reference link. |
+| **`Inline literal start-string without end-string.`** | Inline markup is directly followed by a letter or a digit. | Add a space or a punctuation mark after the closing backquotes, as in <code>``oro/headless`` package</code>. |
 | **`Error in "code-block" directive: invalid option block.`** | The option block has a syntax error. | Check that all `code-block` options are valid. Three blank spaces should separate the option from the left margin, with one blank line after the last option. |
 | **`Malformed table.`** | The table structure is broken. | Check the table proportions. Ensure that the margins and line breaks match the parameters of the other rows in the table. |
 | **`Error with CSV data in "csv-table" directive.`** | The `csv-table` has a syntax error. | Check all punctuation marks, margins, and indentation. See [CSV Tables](#csv-tables). |
