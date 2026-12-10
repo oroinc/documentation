@@ -6680,6 +6680,14 @@ Links (Dev)
 
     <a href="https://hive.oroinc.com/orocommerce-momentum/" target="_blank">OroMomentum program page</a>
 
+.. |Claude Code security documentation| raw:: html
+
+    <a href="https://code.claude.com/docs/en/security" target="_blank">Claude Code security documentation</a>
+
+.. |Claude Code permission modes documentation| raw:: html
+
+    <a href="https://code.claude.com/docs/en/permission-modes" target="_blank">Claude Code permission modes documentation</a>
+
 .. |How to Add/Remove Environment Variables| raw:: html
 
     <a href="https://doc.oroinc.com/cloud/maintenance/env-vars/#how-to-add-remove-environment-variables" target="_blank">How to Add/Remove Environment Variables</a>
