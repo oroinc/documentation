@@ -60,6 +60,12 @@ The **allowed options in the theme configuration** file are the following:
 |                     | on small screens in the UI   |                     |          |
 |                     | and also in a burger menu.   |                     |          |
 +---------------------+------------------------------+---------------------+----------+
+| `logo_high_res`     | The high-resolution logo is  | no                  | no       |
+|                     | displayed in the print       |                     |          |
+|                     | version of documents, such   |                     |          |
+|                     | as order and invoice PDF     |                     |          |
+|                     | files.                       |                     |          |
++---------------------+------------------------------+---------------------+----------+
 | `rtl_support`       | Defines whether Theme        | no                  | no       |
 |                     | supports RTL and additional  |                     |          |
 |                     | \*.rtl.css\ files            |                     |          |

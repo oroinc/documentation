@@ -23,6 +23,8 @@ All the themes use the same :ref:`Javascript Architecture <dev-doc-frontend-java
 
 :ref:`Right to Left UI Support <frontend--rtl-support>` guides you on how to enable "Right to Left" text direction UI.
 
+:ref:`Accessibility <frontend--accessibility>` explains how to build storefront components that screen reader users can perceive and operate, for example, how to announce dynamic changes with ARIA live regions.
+
 .. admonition:: Business Tip
 
     Planning to invest in a digital commerce solution? Read our platform comparison guide to explore and review the |top B2B eCommerce platforms|.
@@ -40,6 +42,7 @@ All the themes use the same :ref:`Javascript Architecture <dev-doc-frontend-java
     back-office/index
     pnpm-package-manager
     rtl-support
+    accessibility/index
     Incompatibilities in 7.0 LTS <frontend-incompatibility/index>
 
 .. include:: /include/include-links-seo.rst
