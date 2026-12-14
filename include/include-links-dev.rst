@@ -6731,3 +6731,11 @@ Links (Dev)
 .. |RabbitMQ access control| raw:: html
 
     <a href="https://www.rabbitmq.com/docs/access-control" target="_blank">RabbitMQ access control</a>
+
+.. |WAI-ARIA specification| raw:: html
+
+    <a href="https://www.w3.org/TR/wai-aria/" target="_blank">WAI-ARIA specification</a>
+
+.. |MDN ARIA live regions| raw:: html
+
+    <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions" target="_blank">MDN ARIA live regions</a>
