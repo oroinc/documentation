@@ -22,7 +22,7 @@ Storefront JavaScript SDK
 
 The :ref:`Storefront JavaScript SDK <dev-doc-headless-storefront-sdk>` is written in TypeScript. It provides a typed client for the Storefront API and utility functions for common storefront development tasks, such as grouping product prices and building category paths.
 
-The API client is generated from the OpenAPI specification of the Storefront API. If your OroCommerce application exposes additional API resources or extends the existing ones, you can generate a project-specific SDK from the OpenAPI specification of your application. The project-specific SDK includes the generated API client and a copy of the SDK utilities. It replaces the packaged SDK in your application.
+The API client is generated from the OpenAPI specification of the Storefront API. The SDK package has only the API classes of the resources used by the Nuxt reference storefront. For other or custom API resources, you can generate a project-specific SDK from the OpenAPI specification of your OroCommerce application. The project-specific SDK includes the generated API client and a copy of the SDK utilities. It replaces the packaged SDK in your application.
 
 .. list-table::
    :header-rows: 1

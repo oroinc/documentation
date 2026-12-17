@@ -109,7 +109,7 @@ After the order is placed, the order confirmation page of OroCommerce links to t
 The storefront page at this URL can show the order in one of the following ways:
 
 * as an embedded page, as the Nuxt reference storefront does with the ``embedded_order_view`` fragment and the ``id`` parameter (see :ref:`Integrate Embedded Pages <dev-doc-headless-storefront-build-your-own-integrate-sdk-and-components--embedded>`);
-* as an API-based page, with the order from ``GET /api/orders/{id}``, the ``ordersIdGet()`` method of the ``OrdersApi`` class of the SDK.
+* as an API-based page, with the order from ``GET /api/orders/{id}``, the ``ordersIdGet()`` method of the ``OrdersApi`` class of a project-specific SDK generated with the ``orders`` resource (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
 
 The order ID in the URL does not give access to the order. OroCommerce checks the access of the customer user for the fragment request or the Storefront API request. The order page of the reference storefront uses the ``auth`` route middleware, so it is available only to signed-in customer users. A guest cannot read orders through the Storefront API, because the API returns ``403 Forbidden`` for the ``orders`` requests of a guest.
 

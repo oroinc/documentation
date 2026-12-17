@@ -41,7 +41,12 @@
       <ul>
         <li><a href="{{ pathto(link_prefix ~ 'backend/index') }}">Backend Developer Guide</a></li>
         <li><a href="{{ pathto(link_prefix ~ 'frontend/index') }}">Frontend Developer Guide</a></li>
+        {#- The Headless Storefront Developer Guide exists only in master, so the other versions link to its master version. #}
+        {%- if current_version and current_version.release != 'master' %}
+        <li><a href="/master/headless-storefront/">Headless Storefront Guide</a></li>
+        {%- else %}
         <li><a href="{{ pathto(link_prefix ~ 'headless-storefront/index') }}">Headless Storefront Guide</a></li>
+        {%- endif %}
         <li><a href="{{ pathto(link_prefix ~ 'bundles/index') }}">Oro Bundles & Components</a></li>
         <li><a href="{{ pathto(link_prefix ~ 'api/index') }}">Web Services API Guide</a></li>
         <li><a href="{{ pathto(link_prefix ~ 'community/index') }}">Community Guide</a></li>

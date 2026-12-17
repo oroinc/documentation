@@ -8,14 +8,14 @@
 Generating a Project-Specific SDK
 =================================
 
-The API client of the Storefront JavaScript SDK package is generated from the OpenAPI specification of the Storefront API of a standard OroCommerce application. If your OroCommerce application has custom API resources, or adds fields or relationships to the existing API resources, and your storefront uses them, generate a project-specific SDK from the OpenAPI specification of your application. Its API classes, methods, and models then include the custom resources and fields, so the TypeScript compiler checks them in your code.
+The API client of the Storefront JavaScript SDK package has only the API classes of the Storefront API resources used by the Nuxt reference storefront (see `OpenAPI Specification Requirements`_). If your storefront uses other resources, or custom resources, fields, or relationships of your OroCommerce application, generate a project-specific SDK from the OpenAPI specification of your application.
+
+The API classes, methods, and models of the project-specific SDK include the resources and fields of the specification.
 
 A project-specific SDK consists of the following parts:
 
 * the API client generated from the OpenAPI specification of your application;
 * a copy of the utilities and the middleware of the installed SDK package.
-
-When your storefront uses only the standard resources and fields of the Storefront API, use the SDK package.
 
 Requirements
 ------------
@@ -99,16 +99,39 @@ For a Nuxt application based on the reference storefront layer, see `Use a Proje
 OpenAPI Specification Requirements
 ----------------------------------
 
-Generate a project-specific SDK from the full OpenAPI specification of the Storefront API of your application. The :ref:`oro:api:doc:open-api:dump <oroapidocopenapidump-command>` command includes all resources of the API unless you limit them with the ``--entity`` option.
+Generate a project-specific SDK from an OpenAPI specification with the resources used by your storefront. The :ref:`oro:api:doc:open-api:dump <oroapidocopenapidump-command>` command includes all resources of the API unless you limit them with the ``--entity`` option. The option takes the name of an API resource, such as ``products``. The specification always includes the OAuth 2.0 token endpoint.
 
-The utilities and the Session Transfer class of the SDK use the models generated for the following parts of the specification, so a limited specification must still include them:
+The SDK package has the API classes of the following resources:
 
-* the ``products``, ``productimages``, ``localizations``, ``shoppinglists``, and ``shoppinglistitems`` resources;
-* the OAuth 2.0 token endpoint.
+* ``products``, ``productimages``, ``localizations``, ``shoppinglists``, and ``shoppinglistitems``, used by the utilities and the Session Transfer class of the SDK;
+* ``productunits``, ``productsearch``, ``landingpages``, ``customerusers``, ``menus``, ``checkouts``, and ``orders``, used by the Nuxt reference storefront layer.
 
-The server routes of the Nuxt reference storefront layer use more API classes, for example, for landing pages, product search, customer users, and menus.
+A limited specification must include the resources used by the utilities. For an application based on the Nuxt reference storefront, it must include all these resources.
 
-If the specification does not include a resource used by the utilities or the layer, the generation and the build of the SDK still finish. The build output shows TypeScript errors for the missing models, but the build does not stop. Then the ``nuxt typecheck`` and ``nuxt build`` commands of the application fail, for example, with ``Module '"@orosdk"' has no exported member 'LandingpagesApi'``. The layer imports the API classes of all its server routes in one file, so a missing resource stops the build of the whole storefront server, not only of one route.
+The following command recreates the specification with the resources of the SDK package:
+
+.. code-block:: bash
+
+   php bin/console oro:api:doc:open-api:dump --view=frontend_rest_json_api --format=yaml \
+       --entity=products --entity=productimages --entity=localizations \
+       --entity=shoppinglists --entity=shoppinglistitems \
+       --entity=productunits --entity=productsearch --entity=landingpages \
+       --entity=customerusers --entity=menus --entity=checkouts --entity=orders \
+       > specification.yml
+
+For an application based on the Nuxt reference storefront (or a storefront of your own that replicates its functionality) with a custom ``acmewarranties`` resource, add this resource to the command:
+
+.. code-block:: bash
+
+   php bin/console oro:api:doc:open-api:dump --view=frontend_rest_json_api --format=yaml \
+       --entity=products --entity=productimages --entity=localizations \
+       --entity=shoppinglists --entity=shoppinglistitems \
+       --entity=productunits --entity=productsearch --entity=landingpages \
+       --entity=customerusers --entity=menus --entity=checkouts --entity=orders \
+       --entity=acmewarranties \
+       > specification.yml
+
+If the specification does not include a resource used by the utilities or the layer, the generation and the build of the SDK still finish. The build output shows TypeScript errors for the missing models, but the build does not stop. Then the ``nuxt typecheck`` and ``nuxt build`` commands of an application based on the Nuxt reference storefront fail, for example, with ``Module '"@orosdk"' has no exported member 'LandingpagesApi'``. The layer imports the API classes of all its server routes in one file, so a missing resource stops the build of the whole storefront server, not only of one route.
 
 .. _dev-doc-headless-storefront-sdk-extending--regenerate:
 

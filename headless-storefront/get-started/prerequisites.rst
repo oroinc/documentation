@@ -65,7 +65,7 @@ To run the Nuxt reference storefront, install the following tools:
 
 Other Node.js versions are not supported. The sample storefront application lists the supported versions in the ``engines`` field of its ``package.json`` file. To check the installed versions, run ``node --version`` and ``pnpm --version``.
 
-Java 11 or later is needed only to generate a project-specific SDK from the OpenAPI specification of your OroCommerce application. For details, see :ref:`Connect to a Customized OroCommerce Application <dev-doc-headless-storefront-how-to-connect-to-customized-orocommerce>`.
+Java 11 or later is needed only to generate a project-specific SDK from the OpenAPI specification of your OroCommerce application (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
 
 .. _dev-doc-headless-storefront-get-started-prerequisites--registry:
 

@@ -35,7 +35,7 @@ The SDK supports Node.js 24 LTS or later, and the browsers listed in :ref:`Brows
 Project-Specific SDK
 ^^^^^^^^^^^^^^^^^^^^
 
-The API client of the package includes the Storefront API resources of a standard OroCommerce application. When your OroCommerce application has custom API resources or adds fields to the existing resources, generate a project-specific SDK from the OpenAPI specification of your application instead (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
+The API client of the package has only the API classes of the Storefront API resources used by the Nuxt reference storefront (see :ref:`OpenAPI Specification Requirements <dev-doc-headless-storefront-sdk-extending--specification>`). For other resources, or custom resources and fields of your OroCommerce application, generate a project-specific SDK from the OpenAPI specification of your application (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
 
 Configure the API Client
 ------------------------

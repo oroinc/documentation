@@ -4,6 +4,11 @@
 {%- if current_version and current_version.release != '' %}
 {%- set version_pref = "/" + current_version.release %}
 {%- endif %}
+{# The Headless Storefront Developer Guide exists only in master, so the other versions link to its master version. #}
+{%- set headless_storefront_pref = version_pref %}
+{%- if current_version and current_version.release != 'master' %}
+{%- set headless_storefront_pref = "/master" %}
+{%- endif %}
 
 {% if 'concept-guides' in pagename %}
 {%- set current_subitem = "concept-guides" %}
@@ -231,7 +236,7 @@
                                     </li>
                                     <li class="header__menu-list_desc level2-link  menu-item menu-item-type-custom menu-item-object-custom "
                                         role="none">
-                                        <a href="{{ version_pref }}/headless-storefront/"
+                                        <a href="{{ headless_storefront_pref }}/headless-storefront/"
                                            class=" menu-item menu-item-type-custom menu-item-object-custom header__menu-link {{ 'current-menu-item' if 'headless-storefront' == current_subitem }}"
                                            role="menuitem">Headless Storefront Guide<span class="header__menu-desc">Learn how to set up, configure, run, and customize the OroCommerce headless storefront. </span></a>
                                     </li>

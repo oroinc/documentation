@@ -42,7 +42,7 @@ The ``dependencies`` and ``peerDependencies`` fields of the ``package.json`` fil
      - ``^4.0.0``
    * - ``@oroinc-enterprise/nuxt-storefront``, the reference storefront layer
      - Nuxt (exact dependency)
-     - 4.6.1
+     - ``4.6.1``
    * - ``@oroinc-enterprise/nuxt-storefront``, the reference storefront layer
      - Vue and Vue Router (peer dependencies)
      - ``^3.5.44`` and ``^5.4.0``

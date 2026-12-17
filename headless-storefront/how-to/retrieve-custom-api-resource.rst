@@ -15,7 +15,7 @@ The examples use a custom ``acmewarranties`` API resource. Replace it with your 
 Before You Begin
 ----------------
 
-The SDK package has only the API classes of the standard Storefront API resources. So before you start, make the custom resource available in the Storefront API of your OroCommerce application, and generate a project-specific SDK from the OpenAPI specification of this application. For both steps, see :ref:`Connect to a Customized OroCommerce Application <dev-doc-headless-storefront-how-to-connect-to-customized-orocommerce>`.
+The SDK package has only the API classes of the Storefront API resources used by the Nuxt reference storefront. So before you start, make the custom resource available in the Storefront API of your OroCommerce application, and generate a project-specific SDK from the OpenAPI specification of this application. For both steps, see :ref:`Connect to a Customized OroCommerce Application <dev-doc-headless-storefront-how-to-connect-to-customized-orocommerce>`.
 
 The SDK names come from the resource name in the OpenAPI specification. For example, the project-specific SDK has the following names for the ``GET /api/acmewarranties`` operation of the ``acmewarranties`` resource:
 

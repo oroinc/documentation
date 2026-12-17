@@ -96,7 +96,7 @@ The header shows the name of the signed-in customer user. The ``OroCustomerUser`
 API-Based Implementation
 ------------------------
 
-To build a customer account page with the Storefront API, use the ``CustomerusersApi``, ``CustomersApi``, ``CustomeruserrolesApi``, ``CustomeraddressesApi``, and ``CustomeruseraddressesApi`` classes of the SDK with the access token of the customer user (see :ref:`Authentication <dev-doc-headless-storefront-sdk-authentication>`).
+To build a customer account page with the Storefront API, use the ``CustomerusersApi``, ``CustomersApi``, ``CustomeruserrolesApi``, ``CustomeraddressesApi``, and ``CustomeruseraddressesApi`` classes of the SDK with the access token of the customer user (see :ref:`Authentication <dev-doc-headless-storefront-sdk-authentication>`). Use a project-specific SDK generated with the ``customers``, ``customeruserroles``, ``customeraddresses``, and ``customeruseraddresses`` resources (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
 
 The following example loads the current customer user with the roles and changes the first name:
 

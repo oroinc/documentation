@@ -22,7 +22,7 @@ Install the Packages
      - Installation
    * - ``@oroinc-enterprise/storefront-json-api-sdk``
      - Oro package registry
-     - Required. The generated Storefront API client, the OAuth 2.0 middleware, and the storefront utilities. Configure the access to the registry (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`), then see :ref:`Installation and Configuration <dev-doc-headless-storefront-sdk-installation-and-configuration>`.
+     - Required. The SDK generator, the OAuth 2.0 middleware, and the storefront utilities. Configure the access to the registry (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`), then see :ref:`Installation and Configuration <dev-doc-headless-storefront-sdk-installation-and-configuration>`.
    * - ``@oroinc/commerce-ui``
      - Public npm registry
      - Optional. The Vue 3 components and the framework-agnostic foundation of the UI component library. In a Vue 3 application, install it with ``vue``, ``vue-router``, and ``sass`` (see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
@@ -32,7 +32,7 @@ Install the Packages
 
 Install the same version of all headless storefront packages, and select the version for your OroCommerce version (see :ref:`Version Compatibility <dev-doc-headless-storefront-reference-version-compatibility>`).
 
-When your storefront uses custom API resources or custom fields of your OroCommerce application, generate a project-specific SDK from the OpenAPI specification of this application, and use it instead of the SDK package. The project-specific SDK has the API classes, methods, and TypeScript types for these resources and fields (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
+The API client of the SDK package has only the API classes of the resources used by the Nuxt reference storefront. When your storefront uses other resources, or custom resources and fields of your OroCommerce application, generate a project-specific SDK from the OpenAPI specification of this application, and use it instead of the SDK package (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`).
 
 Set Up the SDK on the Storefront Server
 ---------------------------------------

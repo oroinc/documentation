@@ -311,7 +311,7 @@ The server routes of the layer request the data shown on the pages of the layer.
 
 * to request other fields or relationships of the same resources, pass the parameters in the query string of the server route request (see :ref:`Rendering, Data Fetching, and State Management <dev-doc-headless-storefront-nuxt-storefront-rendering-and-state>`). Read the code of the server route in the layer to see the parameters set by this route;
 * to change the default parameters or the response of a server route of the layer, add a server route with the same path and method to your application (see `Override and Extend Layer Files`_);
-* to use another Storefront API resource, add a server route to your application (see :ref:`Retrieve a Custom API Resource <dev-doc-headless-storefront-how-to-retrieve-custom-api-resource>`);
+* to use another Storefront API resource, generate a project-specific SDK with this resource, and add a server route to your application (see :ref:`Retrieve a Custom API Resource <dev-doc-headless-storefront-how-to-retrieve-custom-api-resource>`);
 * to use the API resources and fields of a customized OroCommerce application with typed methods, generate a project-specific SDK (see :ref:`Connect to a Customized OroCommerce Application <dev-doc-headless-storefront-how-to-connect-to-customized-orocommerce>`).
 
 Embedded and Delegated Pages

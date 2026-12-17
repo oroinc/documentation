@@ -37,7 +37,7 @@ You can also create the specification in the YAML format and download it in the 
 
 Save the specification as the ``specification.yml`` file in the root directory of your storefront application.
 
-The command includes all resources of the API unless you limit them with the ``--entity`` option. Keep all resources in the specification. The server routes of the reference storefront layer and the utilities of the SDK use the API classes and models of standard resources, so a limited specification must still include them (see :ref:`OpenAPI Specification Requirements <dev-doc-headless-storefront-sdk-extending--specification>` in Generating a Project-Specific SDK).
+The command includes all resources of the API unless you limit them with the ``--entity`` option. The project-specific SDK replaces the SDK package, so a limited specification must also include the resources of the SDK package (see :ref:`OpenAPI Specification Requirements <dev-doc-headless-storefront-sdk-extending--specification>` in Generating a Project-Specific SDK).
 
 Generate the SDK
 ----------------

@@ -200,7 +200,7 @@ Menus and Category Navigation
 A storefront can build its menus from the following sources:
 
 * its own configuration, as the Nuxt reference storefront does for the main menu and the footer menus;
-* the master catalog, with ``MastercatalogtreeApi.mastercatalogtreeGet()``. The list of nodes is not paginated, so one response contains all nodes visible to the customer user or the guest. The nodes are sorted by the ``order`` field, and the ``parent`` relationship of each node gives its place in the tree;
+* the master catalog, with ``MastercatalogtreeApi.mastercatalogtreeGet()`` of a project-specific SDK. The list of nodes is not paginated, so one response contains all nodes visible to the customer user or the guest. The nodes are sorted by the ``order`` field, and the ``parent`` relationship of each node gives its place in the tree;
 * a storefront menu of OroCommerce, with the ``menus`` resource;
 * a web catalog, with the ``webcatalogtree`` resource (see :ref:`Content Management and Web Catalogs <dev-doc-headless-storefront-commerce-capabilities-content-and-web-catalogs--api-based>`).
 

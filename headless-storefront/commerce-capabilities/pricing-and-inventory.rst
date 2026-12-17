@@ -101,7 +101,7 @@ Request the ``prices`` field of a product, convert it into price tiers, and find
 * ``code`` --- ``is_upcoming`` for an upcoming product, ``is_low_inventory`` for a product with low inventory and the ``in_stock`` status, and the inventory status code otherwise;
 * ``statusCode`` and ``statusName`` --- the code and the name of the inventory status.
 
-To show the inventory quantity, request ``inventorylevels`` with ``InventorylevelsApi.inventorylevelsGet()`` and the ``filterProduct`` parameter. The response has a record for each product unit, and for each warehouse if the application has warehouses. The ``productsearch`` resource returns ``minimalPrices`` by default. If a request limits the fields of ``productsearch`` with the ``fieldsProductsearch`` parameter, as the ``/api/productsearch`` route of the reference storefront does, add ``minimalPrices`` to this parameter.
+To show the inventory quantity, request ``inventorylevels`` with ``InventorylevelsApi.inventorylevelsGet()`` and the ``filterProduct`` parameter. Use a project-specific SDK generated with the ``inventorylevels`` resource (see :ref:`Generating a Project-Specific SDK <dev-doc-headless-storefront-sdk-extending>`). The response has a record for each product unit, and for each warehouse if the application has warehouses. The ``productsearch`` resource returns ``minimalPrices`` by default. If a request limits the fields of ``productsearch`` with the ``fieldsProductsearch`` parameter, as the ``/api/productsearch`` route of the reference storefront does, add ``minimalPrices`` to this parameter.
 
 Customization
 -------------
