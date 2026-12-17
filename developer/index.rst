@@ -27,7 +27,12 @@ Developer Documentation is intended for developers and contains information abou
 .. raw:: html
 
    <h2><a href="../frontend/">Frontend Developer Guide</a></h2>
-   <p>Frontend Developer Guide provides themes to prototype your application's storefront and back-office design.</p>
+   <p>Customize and extend the built-in storefront and the back-office UI of OroCommerce with the OroCommerce theme and layout system, Twig templates, stylesheets, and JavaScript. The guide also includes the Figma style guide for the visual design of storefront user interfaces.</p>
+
+.. raw:: html
+
+   <h2><a href="../headless-storefront/">Headless Storefront Developer Guide</a></h2>
+   <p>Build, customize, and deploy a headless storefront that connects to OroCommerce through the Storefront API. Customize the Nuxt reference storefront, or build your own storefront with a framework of your choice, the Storefront JavaScript SDK, and the UI component library.</p>
 
 .. raw:: html
 

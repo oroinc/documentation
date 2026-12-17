@@ -6743,3 +6743,7 @@ Links (Dev)
 .. |MDN ARIA live regions| raw:: html
 
     <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions" target="_blank">MDN ARIA live regions</a>
+
+.. |Standard Schema| raw:: html
+
+    <a href="https://standardschema.dev/" target="_blank">Standard Schema</a>

@@ -60,6 +60,7 @@ Find more information about Web API in the following topics:
    enabling-api-feature
    sandbox
    authentication/index
+   storefront-api
    Checkout API <checkout-api>
    http-methods
    http-header-specifics
