@@ -13,7 +13,7 @@ The storefront application uses npm packages, and OroCommerce uses Composer pack
 npm Packages
 ------------
 
-The packages under the ``@oroinc`` scope are in the public npm registry. The packages under the ``@oroinc-enterprise`` scope are in the Oro package registry (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`).
+The packages under the ``@oroinc`` and ``@oroinc-enterprise`` scopes are in the Oro package registry (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`).
 
 Storefront JavaScript SDK
 ^^^^^^^^^^^^^^^^^^^^^^^^^

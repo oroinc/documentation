@@ -72,25 +72,32 @@ Java 11 or later is needed only to generate a project-specific SDK from the Open
 Access to the Oro Package Registry
 ----------------------------------
 
-The headless storefront packages are distributed through two registries:
+The headless storefront packages, under the ``@oroinc`` and ``@oroinc-enterprise`` scopes, are distributed through the Oro package registry, which requires an access key.
 
-* the packages under the ``@oroinc`` scope, such as ``@oroinc/commerce-ui`` and ``@oroinc/validation``, are in the public npm registry;
-* the packages under the ``@oroinc-enterprise`` scope, such as ``@oroinc-enterprise/storefront-json-api-sdk`` and ``@oroinc-enterprise/nuxt-storefront``, are in the Oro package registry, which requires an access key.
-
-To install the ``@oroinc-enterprise`` packages, map the scope to the Oro package registry in the ``.npmrc`` file of your project, and read the access key from an environment variable:
+Map both scopes to the Oro package registry in the ``.npmrc`` file of your project:
 
 .. code-block:: ini
+   :caption: .npmrc
 
+   @oroinc:registry=https://packages.oro.cloud/npm/npm-vetted/
    @oroinc-enterprise:registry=https://packages.oro.cloud/npm/npm-vetted/
+
+Put the access key into the user configuration file of npm and pnpm, ``.npmrc`` in your home directory, and read the key from an environment variable:
+
+.. code-block:: ini
+   :caption: ~/.npmrc
+
    //packages.oro.cloud/npm/:_authToken=${ORO_NPM_TOKEN}
 
-pnpm replaces ``${ORO_NPM_TOKEN}`` with the value of the environment variable. Set the variable before you run ``pnpm install``, and replace ``<ORO_PACKAGE_REGISTRY_KEY>`` with your access key:
+npm and pnpm replace ``${ORO_NPM_TOKEN}`` with the value of the environment variable. Set the variable before you run ``npm`` or ``pnpm`` commands, and replace ``<ORO_PACKAGE_REGISTRY_KEY>`` with your access key:
 
 .. code-block:: bash
 
    export ORO_NPM_TOKEN="<ORO_PACKAGE_REGISTRY_KEY>"
 
-.. important:: Keep the access key private. Do not write it into the ``.npmrc`` file, and do not commit it to version control.
+Do not put the access key line into the ``.npmrc`` file of your project. pnpm 10.34.2 and later 10.x versions, and pnpm 11.5.3 and later, ignore access keys in this file, also when they are read from an environment variable, so the installation fails with the ``ERR_PNPM_FETCH_401`` error (see the "Environment variables in auth settings" section of the `pnpm .npmrc documentation <https://pnpm.io/npmrc>`__).
+
+.. important:: Keep the access key private, and do not commit it to version control.
 
 .. include:: /include/include-links-dev.rst
    :start-after: begin

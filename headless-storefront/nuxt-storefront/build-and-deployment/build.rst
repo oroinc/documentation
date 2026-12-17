@@ -96,6 +96,7 @@ Both images run ``pnpm install`` during the build, so they need access to the Or
 .. code-block:: ini
    :caption: ~/.npmrc.oro
 
+   @oroinc:registry=https://packages.oro.cloud/npm/npm-vetted/
    @oroinc-enterprise:registry=https://packages.oro.cloud/npm/npm-vetted/
    //packages.oro.cloud/npm/:_authToken=<ORO_PACKAGE_REGISTRY_KEY>
 

@@ -22,7 +22,7 @@ Framework Versions
 
 The packages declare the versions of Nuxt, Vue, and Vue Router that they work with. Your application installs Vue and Vue Router itself, in versions from the peer dependency ranges of the packages. The reference storefront layer depends on one exact Nuxt version, so an application that extends the layer uses this Nuxt version. The Nuxt module of the UI component library declares a Nuxt version range in its module compatibility setting, and Nuxt checks this range when it loads the module.
 
-The ``dependencies`` and ``peerDependencies`` fields of the ``package.json`` file of each package list these versions, and the ``meta.compatibility`` option of the Nuxt module sets the module compatibility range. For example, version 0.1.0 of the packages declares the following versions:
+The ``dependencies`` and ``peerDependencies`` fields of the ``package.json`` file of each package list these versions, and the ``meta.compatibility`` option of the Nuxt module sets the module compatibility range. For example, version 0.1.1 of the packages declares the following versions:
 
 .. list-table::
    :header-rows: 1

@@ -66,9 +66,9 @@ The sample storefront application contains the following application and develop
    * - ``nuxt.config.ts``
      - Extends the reference storefront layer, sets the stylesheet of the application, and configures the Vercel and Cloudflare presets.
    * - ``package.json``
-     - The dependencies and the ``dev``, ``build``, ``preview``, ``typecheck``, and ``generate-sdk`` scripts.
+     - The dependencies with their exact versions, and the ``dev``, ``build``, ``preview``, ``typecheck``, and ``generate-sdk`` scripts (see :ref:`Upgrading the Reference Storefront <dev-doc-headless-storefront-nuxt-storefront-upgrading>`).
    * - ``pnpm-workspace.yaml``
-     - The versions of the Oro packages, Nuxt, and Vue, in the ``storefront-nuxt`` catalog (see :ref:`Upgrading the Reference Storefront <dev-doc-headless-storefront-nuxt-storefront-upgrading>`).
+     - The pnpm settings, including the ``overrides`` field, which sets the Vue version of all dependencies from the ``storefront-nuxt`` catalog.
    * - ``app/assets/scss/``
      - The styles of the application: ``app.scss`` loads the styles, ``oro-config.scss`` sets the design tokens of the UI component library, and ``theme.scss`` outputs the tokens as CSS custom properties (see :ref:`Customization <dev-doc-headless-storefront-nuxt-storefront-customization>`).
    * - ``public/``

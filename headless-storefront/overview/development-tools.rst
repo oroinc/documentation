@@ -99,7 +99,7 @@ The packages of the SDK, the UI component library, the validation library, and t
 Package Availability
 --------------------
 
-The packages under the ``@oroinc`` scope are distributed through the public npm registry. The packages under the ``@oroinc-enterprise`` scope are distributed through the Oro package registry, which requires authorized access. For the registry configuration, see :ref:`Prerequisites <dev-doc-headless-storefront-get-started-prerequisites>`.
+The packages under the ``@oroinc`` and ``@oroinc-enterprise`` scopes are distributed through the Oro package registry, which requires authorized access. For the registry configuration, see :ref:`Prerequisites <dev-doc-headless-storefront-get-started-prerequisites>`.
 
 OroCommerce Compatibility
 -------------------------

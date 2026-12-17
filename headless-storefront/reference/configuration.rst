@@ -127,7 +127,7 @@ Both commands read an ``oroapi.config`` file in the directory where they run:
 Package Registry Authentication
 -------------------------------
 
-The ``.npmrc`` file of your project reads the access key of the Oro package registry from the ``ORO_NPM_TOKEN`` environment variable (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`).
+The ``.npmrc`` file in your home directory reads the access key of the Oro package registry from the ``ORO_NPM_TOKEN`` environment variable (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`).
 
 .. include:: /include/include-links-dev.rst
    :start-after: begin

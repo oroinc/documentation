@@ -23,22 +23,40 @@ The following headless storefront packages are released together under one versi
 
 Update all these packages of your application to the same version. Other packages in the ``@oroinc`` and ``@oroinc-enterprise`` scopes can have their own versions. For the OroCommerce versions supported by a package version, see :ref:`Version Compatibility <dev-doc-headless-storefront-reference-version-compatibility>`.
 
-The sample storefront application sets the versions of these packages, and of Nuxt, Vue, and the related packages, in the ``storefront-nuxt`` catalog of its ``pnpm-workspace.yaml`` file. Its ``package.json`` file refers to them with ``catalog:storefront-nuxt``. If your application uses this catalog, change the versions in the catalog, not the references in ``package.json``:
+The ``package.json`` file of the sample storefront application sets the exact versions of these packages, and of Nuxt, Vue, and Vue Router. Change these versions in the ``package.json`` file of your application:
+
+.. code-block:: json
+   :caption: package.json
+
+   {
+       "dependencies": {
+           "nuxt": "4.6.1",
+           "vue": "3.5.44",
+           "vue-router": "5.4.0",
+           "@oroinc/commerce-ui": "0.1.1",
+           "@oroinc-enterprise/commerce-ui-nuxt": "0.1.1",
+           "@oroinc-enterprise/nuxt-storefront": "0.1.1",
+           "@oroinc-enterprise/storefront-json-api-sdk": "0.1.1",
+           "@oroinc/validation": "0.1.1"
+       },
+       "devDependencies": {
+           "@oroinc-enterprise/nuxt-lighthouse": "0.1.1"
+       }
+   }
+
+The ``overrides`` field of the ``pnpm-workspace.yaml`` file of the sample storefront application sets the Vue version of all dependencies to the ``vue`` version of the ``storefront-nuxt`` catalog. So when you change the Vue version in ``package.json``, also change it in the catalog:
 
 .. code-block:: yaml
    :caption: pnpm-workspace.yaml
 
+   overrides:
+       vue: 'catalog:storefront-nuxt'
+
    catalogs:
        storefront-nuxt:
-           nuxt: 4.6.1
            vue: 3.5.44
-           '@oroinc/commerce-ui': 0.1.0
-           '@oroinc-enterprise/commerce-ui-nuxt': 0.1.0
-           '@oroinc-enterprise/nuxt-storefront': 0.1.0
-           '@oroinc-enterprise/storefront-json-api-sdk': 0.1.0
-           '@oroinc/validation': 0.1.0
 
-The ``peerDependencies`` field in the ``package.json`` file of the layer lists version ranges. The catalog of the sample storefront application of the same release has the exact versions of Nuxt, Vue, and the other packages released with it, so use it as the reference.
+The ``peerDependencies`` field in the ``package.json`` file of the layer lists version ranges. The ``package.json`` file of the sample storefront application of the same release has the exact versions of Nuxt, Vue, and Vue Router released with it, so use it as the reference.
 
 Each package contains a ``CHANGELOG.md`` file with the changes of each version. Before you upgrade, read the changes of the layer and of the other packages used by your application, especially the breaking changes and the changed configuration. The ``node_modules`` directory contains the changelog of the installed version. To read the changelog of a new version before the update, download the package archive with ``npm pack @oroinc-enterprise/nuxt-storefront@<VERSION>`` and open the ``CHANGELOG.md`` file in it.
 

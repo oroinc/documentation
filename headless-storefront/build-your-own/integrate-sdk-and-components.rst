@@ -13,21 +13,19 @@ This page describes how a storefront built without the reference storefront laye
 Install the Packages
 --------------------
 
+The packages are distributed through the Oro package registry (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`).
+
 .. list-table::
    :header-rows: 1
-   :widths: 35 20 45
+   :widths: 35 65
 
    * - Package
-     - Registry
      - Installation
    * - ``@oroinc-enterprise/storefront-json-api-sdk``
-     - Oro package registry
-     - Required. The SDK generator, the OAuth 2.0 middleware, and the storefront utilities. Configure the access to the registry (see :ref:`Access to the Oro Package Registry <dev-doc-headless-storefront-get-started-prerequisites--registry>`), then see :ref:`Installation and Configuration <dev-doc-headless-storefront-sdk-installation-and-configuration>`.
+     - Required. The SDK generator, the OAuth 2.0 middleware, and the storefront utilities (see :ref:`Installation and Configuration <dev-doc-headless-storefront-sdk-installation-and-configuration>`).
    * - ``@oroinc/commerce-ui``
-     - Public npm registry
      - Optional. The Vue 3 components and the framework-agnostic foundation of the UI component library. In a Vue 3 application, install it with ``vue``, ``vue-router``, and ``sass`` (see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
    * - ``@oroinc/validation``
-     - Public npm registry
      - Optional. Client-side constraints for the validation rules of OroCommerce storefront forms (see :ref:`Form Validation <dev-doc-headless-storefront-ui-components-component-catalog--validation>`). The package does not load the validation rules from OroCommerce, and OroCommerce validates the submitted data again.
 
 Install the same version of all headless storefront packages, and select the version for your OroCommerce version (see :ref:`Version Compatibility <dev-doc-headless-storefront-reference-version-compatibility>`).
