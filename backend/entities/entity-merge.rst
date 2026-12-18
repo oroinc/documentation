@@ -140,8 +140,8 @@ Fields Level Configuration
                     # Example m/d/Y
                     render_datetime_pattern: ~
                     # Control escaping of the value when rendered in Merge table.
-                    # Use 'false' to disable escaping for the field (i.e. RichText) or set a Twig 'escape' method to enable:
-                    # 'html' (or true), 'html_attr', 'css', 'js', 'url'
+                    # Use 'false' for a field that holds HTML (i.e. RichText): the value is rendered as sanitized HTML.
+                    # Any other value escapes the value as HTML.
                     autoescape: true
 
 Example:
