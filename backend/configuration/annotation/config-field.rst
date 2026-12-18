@@ -334,7 +334,7 @@ Settings of :ref:`entity merge <dev-entities-merge>`.
 
 * **render_datetime_pattern** *string* - a date/time pattern. Example: 'm/d/Y'.
 
-* **autoescape** --- controls escaping of the value when rendered in the Merge table. Use 'false' to disable escaping for the field (i.e., RichText) or set the Twig 'escape' method to enable: 'html' (or true), 'html_attr', 'css', 'js', 'url'.
+* **autoescape** --- controls escaping of the value when rendered in the Merge table. Use 'false' for a field that holds HTML (i.e., RichText): the value is rendered as sanitized HTML. Any other value escapes the value as HTML.
 
 * **immutable** *boolean* - is used to prohibit changing the merge association state (regardless of whether it is enabled or not) for the entity. If TRUE, then the current state cannot be changed.
 
