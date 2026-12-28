@@ -731,6 +731,10 @@ The default configuration for extension with alias "oro_customer":
     oro_customer:
         reset:
             ttl:                  86400
+        confirmation:
+
+            # The lifetime of the customer user registration confirmation token, in seconds.
+            ttl:                  86400
         visitor_session:
             cookie_secure:        auto # One of true; false; "auto"
             cookie_httponly:      true
