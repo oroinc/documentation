@@ -8,6 +8,8 @@
 Merchant-Initiated Payments
 ===========================
 
+.. note:: Merchant-initiated payments are available as of OroCommerce version 7.0.6.
+
 A merchant-initiated payment (MIP) is a payment that the merchant runs on stored credentials while the customer is not present. OroPaymentBundle provides the framework for merchant-initiated payments. A payment integration adds the gateway calls.
 
 The framework has two kinds of transactions:

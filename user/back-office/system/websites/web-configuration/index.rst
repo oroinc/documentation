@@ -47,6 +47,7 @@ More information about the options available for each of the two categories is a
   * Customer
 
     * :ref:`Customer Users <system--website--configuration--commerce--customers--customer-users>`
+    * :ref:`Customer User Login <system--website--configuration--commerce--customers--customer-user-login>`
     * :ref:`Interactions <system--website--configuration--commerce--customers--interactions>`
 
   * :ref:`Guests <sys--conf--commerce--guest>`

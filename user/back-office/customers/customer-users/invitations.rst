@@ -12,7 +12,9 @@ Customer user invitations enable you to add a user to a customer account without
 
 Customer users with the required permissions can also send and manage invitations in the storefront. For more information, see the :ref:`Invite a User <frontstore-guide--users-roles--invite-user>` section.
 
-.. note:: Customer user invitations are enabled by default. You can enable or disable them :ref:`globally <sys-config--configuration--commerce--customers--customer-users>` and per :ref:`organization <system--user-mngm--organization--configuration--commerce--customers--customer-users>`, :ref:`website <system--website--configuration--commerce--customers--customer-users>`, :ref:`customer group <user-guide--customer-groups--customer-users--settings>`, and :ref:`customer <user-guide--customers--customer-users--settings>`. A setting configured at a more specific level overrides the inherited setting. When invitations are disabled, the invitation pages and actions are hidden in the back-office and the storefront.
+.. note:: Customer user invitations are available as of OroCommerce version 7.0.6.
+
+.. note:: Customer user invitations are disabled by default. You can enable or disable them :ref:`globally <sys-config--configuration--commerce--customers--customer-users>` and per :ref:`organization <system--user-mngm--organization--configuration--commerce--customers--customer-users>`, :ref:`website <system--website--configuration--commerce--customers--customer-users>`, :ref:`customer group <user-guide--customer-groups--customer-users--settings>`, and :ref:`customer <user-guide--customers--customer-users--settings>`. A setting configured at a more specific level overrides the inherited setting. When invitations are disabled, the invitation pages and actions are hidden in the back-office and the storefront.
 
 .. important:: To send invitations, your role must include permissions to create customer users, view customer user roles, and create customer user invitations. The customers and roles available for selection depend on your access level.
 

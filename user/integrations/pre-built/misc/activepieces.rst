@@ -8,7 +8,7 @@
 Integration with Activepieces
 =============================
 
-.. note:: This feature is available in the OroCommerce Enterprise Edition.
+.. note:: Integration Flow Designer is available in the Enterprise edition as of OroCommerce version 7.0.6.
 
 .. hint:: Please |contact our support team| for more information on available integration options. You can also visit our |extensions store| to explore other integrations and extensions.
 

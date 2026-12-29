@@ -64,7 +64,7 @@ To change the default customer user configuration settings for an organization:
 
 11. In the **Customer User Invitations** section, configure the following option:
 
-   * **Enable Customer User Invitations** --- Enables/disables :ref:`customer user invitations <user-guide--customers--customer-user-invitations>` in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Enabled by default. You can configure this option :ref:`globally <sys-config--configuration--commerce--customers--customer-users>` and per organization, :ref:`website <system--website--configuration--commerce--customers--customer-users>`, :ref:`customer group <user-guide--customer-groups--customer-users--settings>`, and :ref:`customer <user-guide--customers--customer-users--settings>`. A setting configured at a more specific level overrides the inherited setting.
+   * **Enable Customer User Invitations** (available as of OroCommerce version 7.0.6) --- Enables/disables :ref:`customer user invitations <user-guide--customers--customer-user-invitations>` in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Disabled by default. You can configure this option :ref:`globally <sys-config--configuration--commerce--customers--customer-users>` and per organization, :ref:`website <system--website--configuration--commerce--customers--customer-users>`, :ref:`customer group <user-guide--customer-groups--customer-users--settings>`, and :ref:`customer <user-guide--customers--customer-users--settings>`. A setting configured at a more specific level overrides the inherited setting.
 
 12. Click **Save Settings**.
 

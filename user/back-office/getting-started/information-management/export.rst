@@ -40,3 +40,21 @@ To export the necessary records (e.g., customer information) in a .csv format:
          .. image:: /user/img/getting_started/export_import/export_grid_leads.png
             :alt: Highlight the Export Grid button
 
+.. _export-records--access-to-results:
+
+Access to Import and Export Results
+-----------------------------------
+
+.. important:: As of OroCommerce version 7.0.6, access to export files and to import and export error logs is restricted.
+
+By default, you can open only the export files and the error logs of the import and export jobs that you ran. Users with the Administrator role can also open the results of other users.
+
+To open an export file or an error log, your :ref:`role <user-guide-user-management-permissions-roles--actions>` must include both of the following permissions:
+
+* The **View** permission on the **Import/Export result** entity. The access level of this permission defines whose results you can open. For example, the **User** level gives access only to your own results.
+* The **View** permission, at any access level, on the entity that was imported or exported. This requirement applies only to entities that are protected by permissions.
+
+To give a role access to the results of other users, set the **View** permission on the **Import/Export result** entity to a wider access level on the role edit page.
+
+.. note:: During the upgrade to version 7.0.6, the application sets the **View** permission on the **Import/Export result** entity to the **User** level for each role that has a wider level. The Administrator role does not change. If other roles need access to the results of other users, restore the required access level after the upgrade.
+

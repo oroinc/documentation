@@ -10,7 +10,7 @@ Configure Global AI Smart Brief Settings
 
 .. note:: Please |contact our support team| to learn more about OroCommerce Enterprise AI features, discuss how they can meet your business needs, and get started with implementation.
 
-.. note:: The AI Smart Brief feature will be available in the Enterprise edition as of OroCommerce version 7.0.6.
+.. note:: The AI Smart Brief feature is available in the Enterprise edition as of OroCommerce version 7.0.6.
 
 :ref:`AI Smart Brief <concept-guide--ai--smart-brief>` shows a short summary at the top of the back-office customer and request for quote view pages. The block shows a short AI-written paragraph with a list of key facts next to it. OroCommerce computes the facts from its own data. The AI integration only turns these facts into a short paragraph.
 

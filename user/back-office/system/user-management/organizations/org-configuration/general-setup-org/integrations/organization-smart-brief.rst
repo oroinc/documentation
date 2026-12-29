@@ -3,7 +3,7 @@
 Configure AI Smart Brief Settings per Organization
 ==================================================
 
-.. note:: The AI Smart Brief feature will be available in the Enterprise edition as of OroCommerce version 7.0.6.
+.. note:: The AI Smart Brief feature is available in the Enterprise edition as of OroCommerce version 7.0.6.
 
 :ref:`AI Smart Brief <concept-guide--ai--smart-brief>` shows a short AI-written summary with a list of key facts at the top of the back-office customer and request for quote view pages. You can configure AI Smart Brief settings :ref:`globally <admin-configuration-smart-brief-settings>` and per organization. The organization-level settings take precedence over the global settings for the selected organization.
 

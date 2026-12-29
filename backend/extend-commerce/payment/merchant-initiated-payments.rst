@@ -8,6 +8,8 @@
 Add Merchant-Initiated Payments to a Payment Method
 ===================================================
 
+.. note:: Merchant-initiated payments are available as of OroCommerce version 7.0.6.
+
 This topic shows how a payment method integration adds support for merchant-initiated payments (MIP). A merchant-initiated payment is a payment that the merchant runs on stored credentials while the customer is not present. For the concepts, the contract entity, the actions, and the events, see :ref:`Merchant-Initiated Payments <bundle-docs--commerce--payment-bundle--merchant-initiated-payments>`.
 
 The example is the Payment Term method of OroPaymentTermBundle. The method has no gateway, so its credential is the identifier of the payment term of the customer. The steps apply to any payment method that is built as described in :ref:`Create Payment Method Integrations <dev-extend-commerce-payment-create-payment-method>`. Replace the Payment Term classes with the classes of your integration.

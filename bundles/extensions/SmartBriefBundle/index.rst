@@ -3,7 +3,7 @@
 OroSmartBriefBundle
 ===================
 
-.. note:: OroSmartBriefBundle will be available in the Enterprise edition as of OroCommerce version 7.0.6.
+.. note:: OroSmartBriefBundle is available in the Enterprise edition as of OroCommerce version 7.0.6.
 
 OroSmartBriefBundle adds :ref:`AI Smart Brief <concept-guide--ai--smart-brief>` to the back-office customer and request for quote (RFQ) view pages. The block shows a short AI-written paragraph with a list of key facts about the record next to it.
 

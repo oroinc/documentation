@@ -109,7 +109,7 @@ In the Display section, you can configure the following display options:
    * **Enable Left Sidebar** --- Select **Yes** to enable the user to see and use the left sidebar.
    * **Enable Right Sidebar** --- Select **Yes** to enable the user to see and use the right sidebar.
 
-7. In the **AI Smart Brief** section, configure the setting:
+7. In the **AI Smart Brief** section (available in the Enterprise edition as of OroCommerce version 7.0.6), configure the setting:
 
    * **Expand by Default** --- Select this checkbox to open the :ref:`AI Smart Brief <concept-guide--ai--smart-brief>` block expanded on customer and request for quote view pages. When you expand or collapse the block, it keeps that state for the record until the facts of the record change. The section is shown only when AI Smart Brief is enabled.
 

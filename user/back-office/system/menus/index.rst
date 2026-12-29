@@ -174,12 +174,14 @@ The created divider will appear as the last one on the list of children of the s
 Toggle Item Visibility
 ~~~~~~~~~~~~~~~~~~~~~~
 
-1. **Hide a Menu Item** --- To hide the default menu items from the interface, click the necessary menu item in the left panel. Click **Hide** at the top right. Reload the page to see changes.
+1. **Hide a Menu Item** --- To hide a menu item from the interface, click the necessary menu item in the left panel. Click **Hide** at the top right. Reload the page to see changes.
 
    .. important::
       - If a menu that you hide has child items, they will be hidden too.
 
-      - You cannot hide non-default menu items.
+      - You can hide default menu items and menu items that were created manually. The ability to hide manually created menu items is available as of OroCommerce version 7.0.6.
+
+      - You can hide a menu item at a lower configuration level than the level at which it was created. For example, you can hide a globally created menu item for a single organization.
 
 2. **Show a Menu Item** --- To show a previously hidden menu item, click the necessary menu item in the left panel. Click **Show** at the top right. Reload the page to see changes.
 
@@ -194,6 +196,8 @@ Toggle Item Visibility
 
    .. important::
       - You cannot delete default menu items.
+
+      - You can delete a manually created menu item only at the configuration level at which it was created. To remove the menu item from the interface at a lower level, hide it.
 
       - When you delete a menu item that has child items, they will not be deleted but moved to the parent of the menu item that you delete.
 
