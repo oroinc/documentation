@@ -24,7 +24,9 @@ The packages are distributed through the Oro package registry (see :ref:`Access 
    * - ``@oroinc-enterprise/storefront-json-api-sdk``
      - Required. The SDK generator, the OAuth 2.0 middleware, and the storefront utilities (see :ref:`Installation and Configuration <dev-doc-headless-storefront-sdk-installation-and-configuration>`).
    * - ``@oroinc/commerce-ui``
-     - Optional. The Vue 3 components and the framework-agnostic foundation of the UI component library. In a Vue 3 application, install it with ``vue``, ``vue-router``, and ``sass`` (see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
+     - Optional. The framework-agnostic foundation of the UI component library, for an application without Vue (see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
+   * - ``@oroinc/commerce-ui-vue``
+     - Optional. The Vue 3 components of the UI component library. In a Vue 3 application, install it with ``vue``, ``vue-router``, and ``sass`` (see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
    * - ``@oroinc/validation``
      - Optional. Client-side constraints for the validation rules of OroCommerce storefront forms (see :ref:`Form Validation <dev-doc-headless-storefront-ui-components-component-catalog--validation>`). The package does not load the validation rules from OroCommerce, and OroCommerce validates the submitted data again.
 

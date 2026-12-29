@@ -60,7 +60,7 @@ To add behavior or default values to a component, create your own component that
 .. code-block:: html
 
    <script setup lang="ts">
-   import { Breadcrumbs as OroBreadcrumbsSource } from '@oroinc/commerce-ui';
+   import { Breadcrumbs as OroBreadcrumbsSource } from '@oroinc/commerce-ui-vue';
    import type { Breadcrumbs } from '@oroinc/commerce-ui/types';
 
    const props = defineProps<Partial<Breadcrumbs>>();
@@ -84,7 +84,7 @@ To add behavior or default values to a component, create your own component that
        />
    </template>
 
-Import the library component explicitly from ``@oroinc/commerce-ui``, under another name, as in the example. In a Nuxt application, the ``<OroBreadcrumbs>`` tag in the wrapper would render the wrapper itself, because Nuxt registers the wrapper under this name (see `Replace a Component in a Nuxt Application`_).
+Import the library component explicitly from ``@oroinc/commerce-ui-vue``, under another name, as in the example. In a Nuxt application, the ``<OroBreadcrumbs>`` tag in the wrapper would render the wrapper itself, because Nuxt registers the wrapper under this name (see `Replace a Component in a Nuxt Application`_).
 
 Replace a Component in a Nuxt Application
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

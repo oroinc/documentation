@@ -8,7 +8,7 @@
 Component Catalog
 =================
 
-This page lists the Vue 3 components, composables, and directives exported from ``@oroinc/commerce-ui``. Import them by name, for example, ``import { Button } from '@oroinc/commerce-ui'``. In a Nuxt application with the ``@oroinc-enterprise/commerce-ui-nuxt`` module, use the components with the ``Oro`` prefix, for example, ``<OroButton>``, without an import (see :ref:`Framework Integration <dev-doc-headless-storefront-ui-components-framework-integration>`).
+This page lists the Vue 3 components, composables, and directives exported from ``@oroinc/commerce-ui-vue``. Import them by name, for example, ``import { Button } from '@oroinc/commerce-ui-vue'``. In a Nuxt application with the ``@oroinc-enterprise/commerce-ui-nuxt`` module, use the components with the ``Oro`` prefix, for example, ``<OroButton>``, without an import (see :ref:`Framework Integration <dev-doc-headless-storefront-ui-components-framework-integration>`).
 
 For the props of a component, see its TypeScript type in ``@oroinc/commerce-ui/types``. The slots and events are defined in the component file.
 
@@ -191,7 +191,7 @@ Layout
 Component Parts
 ---------------
 
-The following component parts are not exported from ``@oroinc/commerce-ui``:
+The following component parts are not exported from ``@oroinc/commerce-ui-vue``:
 
 * the ``Dialog`` parts, such as ``DialogHeader``, ``DialogBody``, and ``DialogFooter``;
 * the ``Carousel`` parts, such as ``CarouselArrows``, ``CarouselDots``, and ``CarouselThumbnails``;
@@ -202,7 +202,7 @@ Import these parts from their files:
 
 .. code-block:: ts
 
-   import DialogHeader from '@oroinc/commerce-ui/components/dialog/DialogHeader.vue';
+   import DialogHeader from '@oroinc/commerce-ui-vue/components/dialog/DialogHeader.vue';
 
 The Nuxt module registers these parts as well, for example, as ``<OroDialogHeader>``.
 

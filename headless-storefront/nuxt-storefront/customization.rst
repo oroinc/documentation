@@ -101,7 +101,7 @@ The design tokens, such as the colors, are set in the ``app/assets/scss/oro-conf
 .. code-block:: scss
    :caption: app/assets/scss/oro-config.scss
 
-   @forward '@oroinc/commerce-ui/scss/config' with (
+   @forward '@oroinc/commerce-ui-vue/scss/config' with (
        $vars: (
            'theme-primary-main': #006ad9,
            'theme-primary-hover': #004fa2,
@@ -140,7 +140,7 @@ To add your own styles, add a stylesheet to your application and load it at the 
    :caption: app/assets/scss/app.scss
 
    @use '~/assets/scss/theme';
-   @use '@oroinc/commerce-ui/scss/font-face';
+   @use '@oroinc/commerce-ui-vue/scss/font-face';
    @use '@layers/core/assets/scss/base';
    @use '@layers/core/assets/cms-content';
    @use '@layers/core/assets/scss/components';
@@ -155,7 +155,7 @@ To remove a stylesheet of the layer, remove its line from your ``app.scss`` file
 Fonts
 ^^^^^
 
-The sample storefront application uses the Plus Jakarta Sans font of the UI component library. Its ``app.scss`` file loads the ``@font-face`` rule of the library with ``@use '@oroinc/commerce-ui/scss/font-face'``, and the layer serves the font file from its ``public/fonts`` directory.
+The sample storefront application uses the Plus Jakarta Sans font of the UI component library. Its ``app.scss`` file loads the ``@font-face`` rule of the library with ``@use '@oroinc/commerce-ui-vue/scss/font-face'``, and the layer serves the font file from its ``public/fonts`` directory.
 
 To use another font, for example, Acme Sans:
 
@@ -197,13 +197,13 @@ To use another font, for example, Acme Sans:
    .. code-block:: scss
       :caption: app/assets/scss/oro-config.scss
 
-      @forward '@oroinc/commerce-ui/scss/config' with (
+      @forward '@oroinc/commerce-ui-vue/scss/config' with (
           $vars: (
               'theme-font-family': "'Acme Sans', Helvetica, Arial, sans-serif",
           )
       );
 
-The buttons, the dropdown items, and the form fields of the UI component library use this token directly. Without the ``@use '@oroinc/commerce-ui/scss/font-face'`` line, browsers do not download the Plus Jakarta Sans font file.
+The buttons, the dropdown items, and the form fields of the UI component library use this token directly. Without the ``@use '@oroinc/commerce-ui-vue/scss/font-face'`` line, browsers do not download the Plus Jakarta Sans font file.
 
 Styles of Embedded Pages
 ^^^^^^^^^^^^^^^^^^^^^^^^

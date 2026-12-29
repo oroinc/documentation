@@ -99,7 +99,7 @@ The package publishes its SCSS files under ``@oroinc/commerce-ui/scss/``. The ma
    * - ``scss/components``
      - Forwards the stylesheet of each component with a prefix, for example, ``button-styles``
    * - ``scss/components/<name>/...``
-     - The stylesheet of one component, for example, ``scss/components/button``
+     - The stylesheet of one component, for example, ``scss/components/button/index``
    * - ``scss/mixins/...``
      - Mixins, for example, ``layer``, ``media-query``, ``reduced-motion``, and ``visually-hidden``
 
@@ -107,7 +107,7 @@ A component stylesheet does not output CSS until you include its ``styles`` mixi
 
 .. code-block:: scss
 
-   @use '@oroinc/commerce-ui/scss/components/button' as button;
+   @use '@oroinc/commerce-ui/scss/components/button/index' as button;
 
    @include button.styles;
 
@@ -268,7 +268,7 @@ Each component stylesheet has its own variables with the ``!default`` flag. Conf
 
 .. code-block:: scss
 
-   @use '@oroinc/commerce-ui/scss/components/button' as button with (
+   @use '@oroinc/commerce-ui/scss/components/button/index' as button with (
        $btn-rounded-border-radius: 4px,
        $btn-sizes-default-min-height: 40px
    );

@@ -20,7 +20,7 @@ The API client of a project-specific SDK is generated from the OpenAPI specifica
 Framework Versions
 ------------------
 
-The packages declare the versions of Nuxt, Vue, and Vue Router that they work with. Your application installs Vue and Vue Router itself, in versions from the peer dependency ranges of the packages. The reference storefront layer depends on one exact Nuxt version, so an application that extends the layer uses this Nuxt version. The Nuxt module of the UI component library declares a Nuxt version range in its module compatibility setting, and Nuxt checks this range when it loads the module.
+The packages declare the versions of Nuxt, Vue, and Vue Router that they work with. Your application installs Vue and Vue Router itself, in the versions that the packages declare as peer dependencies. The reference storefront layer depends on one exact Nuxt version, so an application that extends the layer uses this Nuxt version. The Nuxt module of the UI component library declares a Nuxt version range in its module compatibility setting, and Nuxt checks this range when it loads the module.
 
 The ``dependencies`` and ``peerDependencies`` fields of the ``package.json`` file of each package list these versions, and the ``meta.compatibility`` option of the Nuxt module sets the module compatibility range. For example, version 0.1.1 of the packages declares the following versions:
 
@@ -31,12 +31,12 @@ The ``dependencies`` and ``peerDependencies`` fields of the ``package.json`` fil
    * - Package
      - Dependency
      - Version
-   * - ``@oroinc/commerce-ui``, for a Vue application
+   * - ``@oroinc/commerce-ui-vue``, for a Vue application
      - Vue (peer dependency)
-     - ``^3.5.44``
-   * - ``@oroinc/commerce-ui``, for a Vue application
+     - ``3.5.44``
+   * - ``@oroinc/commerce-ui-vue``, for a Vue application
      - Vue Router (peer dependency)
-     - ``^5.4.0``
+     - ``5.4.0``
    * - ``@oroinc-enterprise/commerce-ui-nuxt``, for a Nuxt application
      - Nuxt (module compatibility setting)
      - ``^4.0.0``
@@ -45,7 +45,7 @@ The ``dependencies`` and ``peerDependencies`` fields of the ``package.json`` fil
      - ``4.6.1``
    * - ``@oroinc-enterprise/nuxt-storefront``, the reference storefront layer
      - Vue and Vue Router (peer dependencies)
-     - ``^3.5.44`` and ``^5.4.0``
+     - ``3.5.44`` and ``5.4.0``
    * - ``@oroinc-enterprise/nuxt-lighthouse``
      - Nuxt and Vue Router (peer dependencies)
      - ``>=4.6.1 <5`` and ``^5.4.0``

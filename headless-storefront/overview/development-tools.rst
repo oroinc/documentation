@@ -49,7 +49,9 @@ The framework-agnostic foundation includes TypeScript types, SCSS styles, and de
    * - Package
      - Description
    * - ``@oroinc/commerce-ui``
-     - Framework-agnostic design resources and Vue 3 UI components
+     - Framework-agnostic design resources: types, helper functions, styles, and design tokens
+   * - ``@oroinc/commerce-ui-vue``
+     - Vue 3 UI components, composables, and directives
    * - ``@oroinc-enterprise/commerce-ui-nuxt``
      - Nuxt module that integrates the UI component library into a Nuxt application
 

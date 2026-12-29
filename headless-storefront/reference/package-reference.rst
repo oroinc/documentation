@@ -39,7 +39,9 @@ UI Component Library and Validation Library
    * - Package
      - Purpose
    * - ``@oroinc/commerce-ui``
-     - Install it to use the :ref:`UI component library <dev-doc-headless-storefront-ui-components>`, with the framework-agnostic foundation and the Vue 3 components (for the entry points, see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
+     - Install it to use the framework-agnostic foundation of the :ref:`UI component library <dev-doc-headless-storefront-ui-components>` in an application without Vue (see :ref:`Installation <dev-doc-headless-storefront-ui-components-installation>`).
+   * - ``@oroinc/commerce-ui-vue``
+     - Install it to use the Vue 3 components of the library in a Vue or Nuxt application (see :ref:`Component Catalog <dev-doc-headless-storefront-ui-components-component-catalog>`).
    * - ``@oroinc-enterprise/commerce-ui-nuxt``
      - Add it to use the UI component library in a Nuxt application (see :ref:`Framework Integration <dev-doc-headless-storefront-ui-components-framework-integration>`).
    * - ``@oroinc/validation``
