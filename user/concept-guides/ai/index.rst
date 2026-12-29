@@ -128,6 +128,8 @@ For more information on how to set up Smart Order automation, see :ref:`Create a
 AI Smart Brief
 --------------
 
+.. note:: The AI Smart Brief feature is available in the Enterprise edition as of OroCommerce version 6.1.12.
+
 AI Smart Brief shows a short summary at the top of the back-office customer and request for quote view pages. OroCommerce computes every fact in the summary, such as dates, totals, statuses, counts, and price differences, from its own data. The selected AI provider, OpenAI or Vertex AI, only turns these facts into a short paragraph. OroCommerce shows the facts next to the paragraph. Each user's summary reflects only the records that this user can view.
 
 For more information, see :ref:`AI Smart Brief <concept-guide--ai--smart-brief>`.

@@ -53,6 +53,7 @@ The following categories of settings are available for system configuration at o
   * Customer
 
     * :ref:`Customer Users <system--user-mngm--organization--configuration--commerce--customers--customer-users>`
+    * :ref:`Customer User Login <system--user-mngm--organization--configuration--commerce--customers--customer-user-login>`
     * :ref:`Interactions <sys--conf--commerce--customer--interactions-organization>`
 
   * Design

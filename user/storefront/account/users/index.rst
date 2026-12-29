@@ -53,7 +53,7 @@ Create a New User
 
 To create a new user, click **+Create User** at the top right of the page, next to the view table name.
 
-If you want the new user to complete their own profile and choose their password, send them an invitation instead.
+If you want the new user to complete their own profile and choose their password, send them an invitation instead (available as of OroCommerce version 6.1.12).
 See :ref:`Invite Customer Users <user-guide--customers--customer-user-invitations>` for instructions.
 
 A form will emerge with the following data to provide:
@@ -78,6 +78,8 @@ A form will emerge with the following data to provide:
 
 Manage Invitations
 ------------------
+
+.. note:: Customer user invitations are available as of OroCommerce version 6.1.12.
 
 The **Users** page lists the pending invitations that have not expired yet. An invitation link is valid for 24 hours by default.
 

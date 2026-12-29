@@ -69,7 +69,7 @@ Creating an Attribute Programmatically
 
 Do not set the ``field_name`` option yourself. Create the field through ``Oro\Bundle\EntityConfigProBundle\Form\Handler\CreateUpdateConfigFieldHandler::createFieldModel()`` or through the attribute import. Both take the attribute name and derive the field name from it with ``FieldConfigHelper::getAttributeUniqueFieldName()``. The organization of the attribute comes from the current security token.
 
-For an organization specific attribute, setting the ``field_name`` option to the field name of the same field maps the attribute to itself in the entity schema. Saving such a configuration when the schema of the field is updated logs a warning. A global attribute has no generated suffix, so its ``field_name`` option and its field name are legitimately equal. Use the ``oro:entity-config:attribute:fix-field-names`` command to repair the configuration that already contains it.
+For an organization specific attribute, setting the ``field_name`` option to the field name of the same field maps the attribute to itself in the entity schema. Saving such a configuration when the schema of the field is updated logs a warning. A global attribute has no generated suffix, so its ``field_name`` option and its field name are legitimately equal. Use the ``oro:entity-config:attribute:fix-field-names`` command (available as of OroCommerce version 6.1.12) to repair the configuration that already contains it.
 
 Attribute Families and Groups
 -----------------------------

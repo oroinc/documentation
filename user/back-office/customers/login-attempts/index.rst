@@ -23,6 +23,15 @@ In this case, the data in the datagrid will be filtered by this customer user:
 .. image:: /user/img/customers/login_attempts/filtered_login_attempts.png
    :alt: Filtered Customer User Login Attempts
 
+View Login Attempts Made Through Impersonation
+----------------------------------------------
+
+.. note:: Information about the back-office user who impersonates a customer user is available in the Enterprise edition as of OroCommerce version 6.1.12.
+
+When a back-office user :ref:`logs in to the storefront as a customer user <user-guide--customers--customer-user-impersonate>`, the list shows **Impersonated by** and the name of the back-office user below the name of the customer user. As a result, you can distinguish these logins from the logins of the customer user.
+
+To view the logins of a specific back-office user, use the **Impersonated by** filter.
+
 .. include:: /include/include-images.rst
    :start-after: begin
 

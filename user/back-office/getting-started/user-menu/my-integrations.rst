@@ -3,7 +3,7 @@
 My Integrations
 ===============
 
-.. note:: This feature is available in the OroCommerce Enterprise Edition.
+.. note:: Integration Flow Designer is available in the Enterprise edition as of OroCommerce version 6.1.12.
 
 .. hint:: This section is part of the :ref:`Integration Flows Concept Guide <concept-guide--integration-flows>` topic that provides a general understanding of Activepieces integration flows, how they work with OroCommerce, and the business processes that they can automate.
 

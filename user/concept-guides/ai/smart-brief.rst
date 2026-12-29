@@ -10,7 +10,7 @@ AI Smart Brief
 
 .. note:: Please |contact our support team| to learn more about OroCommerce Enterprise AI features, discuss how they can meet your business needs, and get started with implementation.
 
-.. note:: The AI Smart Brief feature will be available in the Enterprise edition as of OroCommerce version 7.0.6.
+.. note:: The AI Smart Brief feature is available in the Enterprise edition as of OroCommerce version 6.1.12.
 
 AI Smart Brief is a back-office feature that shows a short summary at the top of the customer and request for quote (RFQ) view pages. The summary helps a sales representative see the state of a customer account or an RFQ without opening the related grids.
 

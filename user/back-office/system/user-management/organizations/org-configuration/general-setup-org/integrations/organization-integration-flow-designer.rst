@@ -3,7 +3,7 @@
 Configure Integration Flow Designer Settings per Organization
 =============================================================
 
-.. note:: This feature is available in the OroCommerce Enterprise Edition.
+.. note:: Integration Flow Designer is available in the Enterprise edition as of OroCommerce version 6.1.12.
 
 Integration Flow Designer embeds Activepieces, a third-party automation platform, in the OroCommerce back-office. By default, an organization uses the :ref:`global Integration Flow Designer settings <admin-configuration-integration-flow-designer-settings>`. You can override the global values for a particular organization.
 

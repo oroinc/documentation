@@ -37,12 +37,14 @@ The report grid contains the following columns:
   "ENTITY IDENTIFIER","The ID of the entity to which the record belongs."
   "ENTITY NAME","The name of the specific record that changed."
   "DATA","For **entities and entity fields**, DATA displays the details of the change made to the entity. For **configuration settings**, DATA displays the location of the changed setting, followed by its old and new values. The location is shown as a path, for example *Commerce › Product › Promotions › New Arrivals › Maximum Items*. For **menus**, DATA displays the properties of the changed menu item, with their old and new values."
-  "AUTHOR","The name and email address of the user who made the change."
+  "AUTHOR","The name and email address of the user who made the change. If a back-office user made the change while logged in as a customer user, the column also shows **Impersonated by** and the name of the back-office user below the name of the customer user."
   "IMPERSONATION","Shows who made the change while impersonating another user. If the change occurred during an impersonation session, the column shows the IP address and the impersonation token."
   "ORGANIZATION","Organization in which the change was made."
   "LOGGED AT","The date and time when the event was logged."
 
-Use filters to find the required audit record. Use the **Data** filter to search a match in the name of the changed entity or setting (within old and new values) or its location.
+.. note:: The **Impersonated by** information and filter are available in the Enterprise edition as of OroCommerce version 6.1.12. They apply when a back-office user :ref:`impersonates a customer user <user-guide--customers--customer-user-impersonate>`.
+
+Use filters to find the required audit record. Use the **Data** filter to search a match in the name of the changed entity or setting (within old and new values) or its location. Use the **Impersonated by** filter to find the changes that a specific back-office user made while logged in as a customer user.
 
 .. _data-audit-mark-as-auditable:
 
@@ -96,7 +98,7 @@ View Entity Change History
 
 You can review the change history of an auditable entity on its view or edit page. Click **Change History** in the top-right corner of the page to open it.
 
-The history includes the author and the time of the change, and the difference between the previous and the new values.
+The history includes the author and the time of the change, and the difference between the previous and the new values. If a back-office user made the change while logged in as a customer user, the history also shows **Impersonated by** and the name of the back-office user.
 
 .. image:: /user/img/system/data_audit/changed_history.png
    :alt: Changed history of the customer entity

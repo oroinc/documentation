@@ -14,7 +14,7 @@ In the Customer Users section, you can:
 
 * View, edit, and create new customer users.
 * :ref:`Invite people to create their own customer user profiles
-  <user-guide--customers--customer-user-invitations>`.
+  <user-guide--customers--customer-user-invitations>` (available as of OroCommerce version 6.1.12).
 * Select their roles in OroCommerce to define their level of permissions and access to the actions and data in the OroCommerce storefront.
 * Manage customer user information (name, birthday, billing and shipping address, phone number, etc).
 * View requests for quotes, quotes, sales orders, and shopping lists created by the customer user.
@@ -137,6 +137,8 @@ Click |IcImpersonation| **Log in as a User** at the top right to impersonate a c
    :alt: Impersonating a customer user from the customer user view page
 
 The storefront session in impersonation mode opens in a new browser tab.
+
+The name of the back-office user who impersonates the customer user is displayed in :ref:`Data Audit <user-guide-data-audit>` and in :ref:`Customer User Login Attempts <user-guide--customers--customer-login-attempts>` (available as of OroCommerce version 6.1.12).
 
 .. image:: /user/img/customers/customer_user_roles/impersonation-mode.png
    :alt: Impersonation mode in the storefront
