@@ -283,4 +283,6 @@ Links (Cloud)
 
    <a href="https://juicefs.com/en/" target="_blank">JuiceFS</a>
 
+.. |Logging Search| raw:: html
 
+   <a href="https://docs.oracle.com/en-us/iaas/Content/Logging/Concepts/searchinglogs.htm" target="_blank">Logging Search</a>
